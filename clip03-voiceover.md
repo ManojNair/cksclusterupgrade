@@ -91,11 +91,10 @@ Two nginx pods scheduled, both running, with a ClusterIP service in front. Now l
 **[ON SCREEN]** Run:
 
 ```bash
-kubectl run probe --image=busybox:1.36 --rm -it --restart=Never -- \
-  wget -qO- hello
+kubectl run probe --rm -i --restart=Never --image=busybox:1.36 -- wget -qO- 10.108.121.71
 ```
 
-Expected output: the default nginx HTML page, starting with `<!DOCTYPE html>` and ending with `</html>`. The pod cleans itself up because of `--rm`.
+Expected output: the default nginx HTML page, starting with `<!DOCTYPE html>` and ending with `</html>`, followed by `pod "probe" deleted`. The pod cleans itself up because of `--rm`.
 
 And there's the default nginx HTML page. Now that one command actually proves a lot — the scheduler placed a pod, the kubelet pulled the busybox image, DNS resolved the `hello` service name, kube-proxy programmed the routing, and the workload pods actually served traffic. The probe pod cleans itself up because of `--rm`. Let me tear the smoke test down before we move on.
 

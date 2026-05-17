@@ -1,0 +1,19 @@
+Module Title: Upgrading Kubernetes for Security
+
+Learning Objectives:
+
+Upgrade Kubernetes to avoid vulnerabilities.
+
+Module Layout:
+
+Clip 1: Importance of Kubernetes Upgrades
+
+Overview of why keeping Kubernetes up to date is critical for security and vulnerability management.
+
+Clip 2: Demo: Planning and Executing Cluster Upgrades
+
+Step-by-step guide on safely upgrading Kubernetes clusters with minimal downtime.
+
+Clip 3: Demo: Post-Upgrade Validation and Troubleshooting
+
+How to verify successful upgrades and troubleshoot common issues that may arise.
